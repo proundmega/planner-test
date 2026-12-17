@@ -93,3 +93,5 @@ function displayResults(results) {
         resultsDiv.appendChild(div);
     });
 }
+
+// Jenkins validates this script with: node --check script.js
